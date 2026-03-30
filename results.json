@@ -1,0 +1,559 @@
+[
+  {
+    "query_number": 1,
+    "query_text": "Logistic companies in Romania",
+    "filters_applied": {
+      "country_codes": [
+        "ro"
+      ]
+    },
+    "candidates_after_filters": 25,
+    "matches": [
+      {
+        "company_name": "Bunge Romania",
+        "score": 0.5557,
+        "website": "bunge-romania.ro",
+        "country": "ro",
+        "employee_count": null,
+        "revenue": 1506056258,
+        "year_founded": null,
+        "is_public": false
+      },
+      {
+        "company_name": "METRO România",
+        "score": 0.4896,
+        "website": "metro.ro",
+        "country": "ro",
+        "employee_count": 810,
+        "revenue": 1300592908,
+        "year_founded": 1996,
+        "is_public": false
+      },
+      {
+        "company_name": "CBRE Romania",
+        "score": 0.4801,
+        "website": "cbre.ro",
+        "country": "ro",
+        "employee_count": 92,
+        "revenue": 9568739216,
+        "year_founded": 2008,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 2,
+    "query_text": "Public software companies with more than 1,000 employees",
+    "filters_applied": {
+      "min_employees": 1000,
+      "is_public": true
+    },
+    "candidates_after_filters": 37,
+    "matches": [
+      {
+        "company_name": "Capgemini",
+        "score": 0.3477,
+        "website": "capgemini.com",
+        "country": "ca",
+        "employee_count": 341100,
+        "revenue": 53148270656,
+        "year_founded": 1967,
+        "is_public": true
+      },
+      {
+        "company_name": "ASGN",
+        "score": 0.3234,
+        "website": "asgn.com",
+        "country": "us",
+        "employee_count": 21000,
+        "revenue": 5917532636,
+        "year_founded": 1985,
+        "is_public": true
+      },
+      {
+        "company_name": "Booz Allen",
+        "score": 0.308,
+        "website": "boozallen.com",
+        "country": "us",
+        "employee_count": 34200,
+        "revenue": 6739043686,
+        "year_founded": 1914,
+        "is_public": true
+      }
+    ]
+  },
+  {
+    "query_number": 3,
+    "query_text": "Food and beverage manufacturers in France",
+    "filters_applied": {
+      "country_codes": [
+        "fr"
+      ]
+    },
+    "candidates_after_filters": 40,
+    "matches": [
+      {
+        "company_name": "La Limonaderie de Paris",
+        "score": 0.7005,
+        "website": "lalimonaderiedeparis.com",
+        "country": "fr",
+        "employee_count": 4,
+        "revenue": 5436390,
+        "year_founded": 2019,
+        "is_public": false
+      },
+      {
+        "company_name": "Domaine Godeau",
+        "score": 0.6313,
+        "website": null,
+        "country": "fr",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": null,
+        "is_public": false
+      },
+      {
+        "company_name": "Auvergnat Cola",
+        "score": 0.5854,
+        "website": "auvergnatcola.com",
+        "country": "fr",
+        "employee_count": null,
+        "revenue": 34072143,
+        "year_founded": null,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 4,
+    "query_text": "Companies that could supply packaging materials for a direct-to-consumer cosmetics brand",
+    "filters_applied": {},
+    "candidates_after_filters": 449,
+    "matches": [
+      {
+        "company_name": "Lesopack Cos Packaging",
+        "score": 0.6486,
+        "website": "cospackaging.com.au",
+        "country": "au",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": 2010,
+        "is_public": false
+      },
+      {
+        "company_name": "SHEACK Packaging",
+        "score": 0.6462,
+        "website": "sheackpkg.com",
+        "country": "cn",
+        "employee_count": 7,
+        "revenue": 5239575,
+        "year_founded": 2015,
+        "is_public": false
+      },
+      {
+        "company_name": "Aurelo Packaging Co",
+        "score": 0.6361,
+        "website": "aurelopackaging.com.au",
+        "country": "au",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": null,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 5,
+    "query_text": "Construction companies in the United States with revenue over $50 million",
+    "filters_applied": {
+      "country_codes": [
+        "us"
+      ],
+      "min_revenue": 50000000
+    },
+    "candidates_after_filters": 47,
+    "matches": [
+      {
+        "company_name": "BNBuilders",
+        "score": 0.4115,
+        "website": "bnbuilders.com",
+        "country": "us",
+        "employee_count": 750,
+        "revenue": 11795677155,
+        "year_founded": 2000,
+        "is_public": false
+      },
+      {
+        "company_name": "Lemartec",
+        "score": 0.4038,
+        "website": "lemartec.com",
+        "country": "us",
+        "employee_count": 170,
+        "revenue": 15779739398,
+        "year_founded": 1979,
+        "is_public": false
+      },
+      {
+        "company_name": "DPR Construction",
+        "score": 0.3821,
+        "website": "dpr.com",
+        "country": "us",
+        "employee_count": 9000,
+        "revenue": 9530130452,
+        "year_founded": 1990,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 6,
+    "query_text": "Pharmaceutical companies in Switzerland",
+    "filters_applied": {
+      "country_codes": [
+        "ch"
+      ]
+    },
+    "candidates_after_filters": 43,
+    "matches": [
+      {
+        "company_name": "Sumitomo Pharma Switzerland",
+        "score": 0.6786,
+        "website": "sumitomo-pharma.com",
+        "country": "ch",
+        "employee_count": 6250,
+        "revenue": 3530647340,
+        "year_founded": 2023,
+        "is_public": false
+      },
+      {
+        "company_name": "Helsinn",
+        "score": 0.5568,
+        "website": "helsinn.com",
+        "country": "ch",
+        "employee_count": 364,
+        "revenue": 556666094,
+        "year_founded": 1976,
+        "is_public": false
+      },
+      {
+        "company_name": "Tillotts Pharma",
+        "score": 0.5404,
+        "website": "tillotts.com",
+        "country": "ch",
+        "employee_count": 310,
+        "revenue": 474083761,
+        "year_founded": 1986,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 7,
+    "query_text": "B2B SaaS companies providing HR solutions in Europe",
+    "filters_applied": {
+      "country_codes": [
+        "de",
+        "fr",
+        "ro",
+        "ch",
+        "gb",
+        "it",
+        "es",
+        "nl",
+        "be",
+        "at",
+        "pl",
+        "cz",
+        "hu",
+        "pt",
+        "se",
+        "dk",
+        "no",
+        "fi",
+        "ie",
+        "gr",
+        "sk",
+        "hr",
+        "si",
+        "ee",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "cy",
+        "bg",
+        "rs",
+        "ua"
+      ]
+    },
+    "candidates_after_filters": 274,
+    "matches": [
+      {
+        "company_name": "BCS HR Software",
+        "score": 0.5906,
+        "website": "bcs.nl",
+        "country": "nl",
+        "employee_count": 5,
+        "revenue": 1313795,
+        "year_founded": 1978,
+        "is_public": false
+      },
+      {
+        "company_name": "Global HR",
+        "score": 0.5602,
+        "website": "globalhruk.com",
+        "country": "gb",
+        "employee_count": null,
+        "revenue": 16466598,
+        "year_founded": 2016,
+        "is_public": false
+      },
+      {
+        "company_name": "HR Campus",
+        "score": 0.5486,
+        "website": "hr-campus.ch",
+        "country": "ch",
+        "employee_count": 271,
+        "revenue": 67588819,
+        "year_founded": 1998,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 8,
+    "query_text": "Clean energy startups founded after 2018 with fewer than 200 employees",
+    "filters_applied": {
+      "max_employees": 200,
+      "founded_after": 2018
+    },
+    "candidates_after_filters": 81,
+    "matches": [
+      {
+        "company_name": "Norhybrid Renewables",
+        "score": 0.3654,
+        "website": "norhybrid.com",
+        "country": "no",
+        "employee_count": 10,
+        "revenue": 193865443,
+        "year_founded": 2020,
+        "is_public": false
+      },
+      {
+        "company_name": "Fred. Olsen 1848",
+        "score": 0.3601,
+        "website": "fredolsen1848.com",
+        "country": "no",
+        "employee_count": 15,
+        "revenue": 54750063,
+        "year_founded": 2021,
+        "is_public": false
+      },
+      {
+        "company_name": "visusta",
+        "score": 0.3432,
+        "website": "visusta.ch",
+        "country": "ch",
+        "employee_count": 2,
+        "revenue": 576061,
+        "year_founded": 2025,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 9,
+    "query_text": "Fast-growing fintech companies competing with traditional banks in Europe",
+    "filters_applied": {
+      "country_codes": [
+        "de",
+        "fr",
+        "ro",
+        "ch",
+        "gb",
+        "it",
+        "es",
+        "nl",
+        "be",
+        "at",
+        "pl",
+        "cz",
+        "hu",
+        "pt",
+        "se",
+        "dk",
+        "no",
+        "fi",
+        "ie",
+        "gr",
+        "sk",
+        "hr",
+        "si",
+        "ee",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "cy",
+        "bg",
+        "rs",
+        "ua"
+      ]
+    },
+    "candidates_after_filters": 274,
+    "matches": [
+      {
+        "company_name": "European Pay",
+        "score": 0.4142,
+        "website": "european-pay.fr",
+        "country": "fr",
+        "employee_count": 2,
+        "revenue": 513657,
+        "year_founded": 2022,
+        "is_public": false
+      },
+      {
+        "company_name": "New Payment Innovation",
+        "score": 0.4122,
+        "website": "npi.ie",
+        "country": "ie",
+        "employee_count": 51,
+        "revenue": 32327806,
+        "year_founded": 2012,
+        "is_public": false
+      },
+      {
+        "company_name": "Euro-Rijn Financial Services",
+        "score": 0.4106,
+        "website": "erfinancial.services",
+        "country": "nl",
+        "employee_count": null,
+        "revenue": 17515953,
+        "year_founded": 2020,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 10,
+    "query_text": "E-commerce companies using Shopify or similar platforms",
+    "filters_applied": {},
+    "candidates_after_filters": 449,
+    "matches": [
+      {
+        "company_name": "Coles",
+        "score": 0.3873,
+        "website": "coles.com.au",
+        "country": "au",
+        "employee_count": 120000,
+        "revenue": 27260006458,
+        "year_founded": 1914,
+        "is_public": false
+      },
+      {
+        "company_name": "Aurelo Packaging Co",
+        "score": 0.3854,
+        "website": "aurelopackaging.com.au",
+        "country": "au",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": null,
+        "is_public": false
+      },
+      {
+        "company_name": "Walmart",
+        "score": 0.3799,
+        "website": "walmart.com",
+        "country": "us",
+        "employee_count": 2100000,
+        "revenue": 2500388591944,
+        "year_founded": 1962,
+        "is_public": true
+      }
+    ]
+  },
+  {
+    "query_number": 11,
+    "query_text": "Renewable energy equipment manufacturers in Scandinavia",
+    "filters_applied": {
+      "country_codes": [
+        "se",
+        "dk",
+        "no",
+        "fi",
+        "is"
+      ]
+    },
+    "candidates_after_filters": 81,
+    "matches": [
+      {
+        "company_name": "Thyborøn Sydhavn 2 | Vestas-mølle",
+        "score": 0.6792,
+        "website": "thybsydhavnmolle-2.dk",
+        "country": "dk",
+        "employee_count": null,
+        "revenue": 19506407,
+        "year_founded": null,
+        "is_public": false
+      },
+      {
+        "company_name": "Envision Energy Denmark",
+        "score": 0.6765,
+        "website": null,
+        "country": "dk",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": 2007,
+        "is_public": false
+      },
+      {
+        "company_name": "BayWa r.e. Scandinavia",
+        "score": 0.6243,
+        "website": null,
+        "country": "se",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": 2006,
+        "is_public": false
+      }
+    ]
+  },
+  {
+    "query_number": 12,
+    "query_text": "Companies that manufacture or supply critical components for electric vehicle battery production",
+    "filters_applied": {},
+    "candidates_after_filters": 449,
+    "matches": [
+      {
+        "company_name": "Greenbatt Technology",
+        "score": 0.5932,
+        "website": "greenbatt.ch",
+        "country": "ch",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": 2017,
+        "is_public": false
+      },
+      {
+        "company_name": "Fengyang Pengen",
+        "score": 0.5638,
+        "website": "pennenergy.cn",
+        "country": "cn",
+        "employee_count": null,
+        "revenue": 7608704,
+        "year_founded": 2016,
+        "is_public": false
+      },
+      {
+        "company_name": "RJETech",
+        "score": 0.5318,
+        "website": null,
+        "country": "cn",
+        "employee_count": null,
+        "revenue": null,
+        "year_founded": 2022,
+        "is_public": false
+      }
+    ]
+  }
+]
